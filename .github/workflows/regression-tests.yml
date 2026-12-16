@@ -37,6 +37,8 @@ jobs:
         python-version: ${{ matrix.python-version }}
     - name: Setup headless display
       uses: pyvista/setup-headless-display-action@v3
+      with:
+        qt: true
     - name: Build and install
       run: |
         # Install same requirements as to be used during regression testing
