@@ -81,7 +81,7 @@ class Reader():
                     includes += [filename_include]
                 else:
                     includes += [os.path.join(root, filename_include)]
-            self.cards['INCLUDE'].drop(self.cards['INCLUDE'].index, inplace=True)
+            self.cards['INCLUDE'] = self.cards['INCLUDE'].drop(index=self.cards['INCLUDE'].index)
             # Re-run process_deck()
             if includes:
                 logging.info('Found include(s):')
@@ -188,7 +188,7 @@ class Reader():
         for card_name in self.known_cards:
             old_size = self.cards[card_name].shape[0]
             sort_by_field = self.card_interpreters[card_name].field_names[0]
-            self.cards[card_name].drop_duplicates(sort_by_field, inplace=True)
+            self.cards[card_name] = self.cards[card_name].drop_duplicates(subset=sort_by_field)
             new_size = self.cards[card_name].shape[0]
             if old_size != new_size:
                 logging.info('Dropping {} duplicate {}s'.format(old_size - new_size, card_name))
