@@ -57,8 +57,10 @@ jobs:
         # The tests are split into parts for performance / reduced memory footprint.
         # The test coverage is accumulated with --cov-append.
         coverage erase
+        # python -m pytest -v --cov=loadskernel --cov-append --junitxml=testresult_a.xml -k test_integration_internal
         python -m pytest -v --cov=loadskernel --cov-append --junitxml=testresult_b.xml -k test_integration_public
         python -m pytest -v --cov=loadskernel --cov-append --junitxml=testresult_c.xml -k test_unittest
+        python -m pytest -v --cov=modelviewer --cov=loadscompare --cov=responseviewer --cov-append --junitxml=testresult_d.xml -k test_gui
         # Create some reports
         coverage report
         coverage xml -o coverage.xml
