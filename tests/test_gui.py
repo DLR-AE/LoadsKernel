@@ -1,4 +1,5 @@
 import logging
+# The imports of the gui modules are moved into the test such that they are part of the test.
 
 
 class TestLoadsCompare():
