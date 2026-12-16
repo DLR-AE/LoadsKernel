@@ -47,6 +47,11 @@ jobs:
         # Install with -e (in editable mode) to allow the tracking of the test coverage
         pip install -e .[extras,test]
     - name: Analysing the code with pytest
+      env:
+        PYTHONFAULTHANDLER: "1"
+        ETS_TOOLKIT: "qt"
+        QT_API: "pyside6"
+        QT_QPA_PLATFORM: "offscreen"
       run: |
         source $CONDA/etc/profile.d/conda.sh
         conda activate my_env
