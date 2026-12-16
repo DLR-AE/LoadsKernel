@@ -1,6 +1,13 @@
 # Note
 New releases are marked in the repository using tags. Simply checkout the master branch for the lastest version or use git checkout if you require a specific release, for example 'git checkout 2022.10'.
 
+# Release 2026.12
+- Faster AIC matrix generation
+- New tutorial on CFD maneuver loads analysis
+- Small fixes here and there collected during last months
+- Dependencies: removed version limitation of Numpy
+- Testing: fixed problems with third-party software like Miniconda, Node, Pytest, Jupyter, GitHub runner image, etc. to keep continuous integration workflows running
+
 # Release 2026.05
 - New interface for Nastran 95
 - CFD simulations with SU2: tested with RANS, found and fixed a bug during splining

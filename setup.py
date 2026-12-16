@@ -39,7 +39,7 @@ setup(
     python_requires='>=3.12',
     install_requires=['PanelAero',
                       'matplotlib',
-                      'numpy>2.0,<2.4.0',  # Mayavi / VTK does not support numpy >= 2.4.0, wait for release of VTK 9.6
+                      'numpy',
                       'scipy',
                       'h5py',
                       'tables',
