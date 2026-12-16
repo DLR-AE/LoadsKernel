@@ -2,7 +2,7 @@
 New releases are marked in the repository using tags. Simply checkout the master branch for the lastest version or use git checkout if you require a specific release, for example 'git checkout 2022.10'.
 
 # Release 2026.12
-- Faster AIC matrix generation
+- Faster OP4 matrix reading
 - New tutorial on CFD maneuver loads analysis
 - Small fixes here and there collected during last months
 - Dependencies: removed version limitation of Numpy
