@@ -15,7 +15,7 @@ with open('README.md', encoding='utf8') as f:
 
 setup(
     name='LoadsKernel',
-    version='2026.05',
+    version='2026.12',
     description=("The Loads Kernel Software allows for the calculation of quasi-steady and dynamic maneuver loads, "
                  "unsteady gust loads in the time and frequency domain as well as dynamic landing loads based on a "
                  "generic landing gear module."),
@@ -39,7 +39,7 @@ setup(
     python_requires='>=3.12',
     install_requires=['PanelAero',
                       'matplotlib',
-                      'numpy>2.0,<2.4.0',  # Mayavi / VTK does not support numpy >= 2.4.0, wait for release of VTK 9.6
+                      'numpy',
                       'scipy',
                       'h5py',
                       'tables',
